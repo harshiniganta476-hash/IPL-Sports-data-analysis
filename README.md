@@ -1,0 +1,1 @@
+This project focuses on analyzing Indian Premier League (IPL) cricket data using Python. The analysis includes team performance, player statistics, match trends, win analysis, and data visualizations using popular Python libraries.
